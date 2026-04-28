@@ -1,0 +1,172 @@
+*{
+    text-align: center;
+}
+.pixels{
+    border: 4px solid black;
+    height: 320px;
+    width: 320px;
+    margin: 25px auto;
+    display: flex;
+    flex-wrap: wrap;
+    align-content: flex-start;
+}
+.firstcarree{
+    background-color: #0773f7;
+    height: 40px;
+    width: 40px;
+}
+.Secondecase{
+    background-color: #eaf707;
+    height: 40px;
+    width: 80px;
+}
+.troisiemecase{
+    background-color: #0773f7;
+    height: 40px;
+    width: 80px;
+}
+.quatriemecase{
+    background-color: #eaf707;
+    height: 40px;
+    width: 80px;
+}
+.Cinquiemecase{
+    background-color: #0773f7;
+    height: 40px;
+    width: 40px;
+
+}
+.sixiemeCase{
+    background-color: #0773f7;
+    height: 40px;
+    width: 80px;
+}
+.septiemeCase{
+    background-color: #eaf707;
+    height: 40px;
+    width: 40px;
+}
+.case8{
+    background-color: #0773f7;
+    height: 40px;
+    width: 80px;
+}
+.case9{
+    background-color: #eaf707;
+    height: 40px;
+    width: 40px;
+}
+.case10{
+    background-color: #0773f7;
+    height: 40px;
+    width: 80px;
+}
+.case11{
+    background-color: #0773f7;
+    height: 40px;
+    width: 80px;
+}
+.case12{
+    background-color: #eaf707;
+    height: 40px;
+    width: 160px;
+}
+.case13{
+    background-color: #0773f7;
+    height: 40px;
+    width: 80px;
+}
+.case14{
+    background-color: #0773f7;
+    height: 40px;
+    width: 40px;
+
+}
+.case15{
+    background-color: #eaf707;
+    height: 40px;
+    width: 40px;
+}
+.case16{
+    background-color: #0773f7;
+    height: 40px;
+    width: 40px;
+}
+.case17{
+    background-color: #eaf707;
+    height: 40px;
+    width: 40px;
+}
+.case18{
+    
+    background-color: #eaf707;
+    height: 40px;
+    width: 40px;
+}
+.case19{
+    background-color: #0773f7;
+    height: 40px;
+    width: 40px;
+}
+.case20{
+    background-color: #eaf707;
+    height: 40px;
+    width: 40px;
+}
+.case21{
+    background-color: #0773f7;
+    height: 40px;
+    width: 40px;
+}
+.case22{
+    background-color: #0773f7;
+    height: 40px;
+    width: 40px;
+}
+.case23{
+    background-color: #eaf707;
+    height: 40px;
+    width: 240px;
+}
+.case24{
+    background-color: #0773f7;
+    height: 40px;
+    width: 40px;
+}
+.case25{
+    background-color: #0773f7;
+    height: 40px;
+    width: 80px;
+}
+.case26{
+    background-color: #eaf707;
+    height: 40px;
+    width: 160px;
+
+}
+.case27{
+    background-color: #0773f7;
+    height: 40px;
+    width: 80px;
+}
+.case28{
+    background-color: #0773f7;
+    height: 40px;
+    width: 120px;
+}
+.case29{
+    background-color: #eaf707;
+    height: 40px;
+    width: 80px;
+}
+.case30{
+    background-color: #0773f7;
+    height: 40px;
+    width: 120px;
+}
+.case31{
+    background-color: #0773f7;
+    height: 40px;
+    width: 320px;
+
+}
